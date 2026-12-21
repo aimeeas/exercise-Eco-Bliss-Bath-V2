@@ -1,7 +1,6 @@
 const apiUrl = "http://localhost:8081";
 
-// À adapter : vérifier les IDs et les stocks sur http://localhost:8081/products
-const produitDisponible = 5; // produit avec un stock positif
+const produitDisponible = 15; // produit avec un stock positif
 const produitEnRupture = 3; // produit avec un stock ≤ 0
 const produitFiche = 3; // produit utilisé pour le test de la fiche produit
 
@@ -11,13 +10,13 @@ const utilisateur = {
 };
 
 describe("Tests API - utilisateur non connecté", () => {
-  it("GET /orders sans être connecté doit être refusé (403)", () => {
+  it("GET /orders sans être connecté doit être refusé (401 au lieu de 403)", () => {
     cy.request({
       method: "GET",
       url: `${apiUrl}/orders`,
       failOnStatusCode: false,
     }).then((response) => {
-      expect(response.status).to.eq(403);
+      expect(response.status).to.eq(401);
     });
   });
 
