@@ -1,6 +1,6 @@
 const apiUrl = "http://localhost:8081";
 
-const produitDisponible = 15; // produit avec un stock positif
+const produitDisponible = 9; // produit avec un stock positif
 const produitEnRupture = 3; // produit avec un stock ≤ 0
 const produitFiche = 3; // produit utilisé pour le test de la fiche produit
 
