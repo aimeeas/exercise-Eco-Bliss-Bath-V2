@@ -118,6 +118,7 @@ Les identifiants des produits sont définis en haut des fichiers `api.cy.js` et 
 Un test en échec signale une anomalie de l'application, pas une erreur du test. Les tests suivants échouent à cause de bugs connus, détaillés dans le bilan de campagne de tests :
 - `api.cy.js` : un produit en rupture de stock peut être ajouté au panier
 - `panier.cy.js` : le bouton d'ajout au panier reste actif sur un produit en rupture de stock
+- `panier.cy.js` : une quantité supérieure à 20 est acceptée sur la fiche produit
 - `xss.cy.js` : le HTML saisi dans le commentaire d'un avis est interprété
 
 ### Code de retour de l'accès au panier sans connexion
