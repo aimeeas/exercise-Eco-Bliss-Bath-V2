@@ -1,0 +1,26 @@
+{
+  "name": "exercise-eco-bliss-bath-v2",
+  "version": "1.0.0",
+  "description": "Tests automatisés Cypress pour la boutique en ligne Eco Bliss Bath",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aimeeas/exercise-Eco-Bliss-Bath-V2.git"
+  },
+  "keywords": ["cypress", "tests", "e2e", "api"],
+  "author": "Aimêe Andrade Silva",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aimeeas/exercise-Eco-Bliss-Bath-V2/issues"
+  },
+  "homepage": "https://github.com/aimeeas/exercise-Eco-Bliss-Bath-V2#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}

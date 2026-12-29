@@ -10,9 +10,9 @@ const utilisateur = {
 };
 
 // À vérifier : ouvrez une fiche produit sur le site et regardez l'adresse dans la barre du navigateur
-const pageProduitDisponible = "/#/products/5"; // "Poussière de lune", stock positif
+const pageProduitDisponible = "/#/products/9"; // "Mousse de rêve", stock positif
 const pageProduitEnRupture = "/#/products/3"; // "Sentiments printaniers", stock négatif
-const idProduitDisponible = 5;
+const idProduitDisponible = 9;
 
 // Se connecter en passant par le formulaire du site
 function seConnecter() {
@@ -71,7 +71,7 @@ describe("Fonctionnel - Panier", () => {
       cy.get('[data-cy="detail-product-add"]').click();
 
       // Le produit apparaît dans le panier
-      cy.get('[data-cy="cart-line"]').should("contain", "Poussière de lune");
+      cy.get('[data-cy="cart-line"]').should("contain", "Mousse de rêve");
 
       // Retour sur la fiche produit : le stock a diminué de 1
       cy.visit(pageProduitDisponible);
@@ -84,7 +84,7 @@ describe("Fonctionnel - Panier", () => {
       cy.visit(pageProduitDisponible);
       cy.get('[data-cy="detail-product-quantity"]').clear().type("2");
       cy.get('[data-cy="detail-product-add"]').click();
-      cy.get('[data-cy="cart-line"]').should("contain", "Poussière de lune");
+      cy.get('[data-cy="cart-line"]').should("contain", "Mousse de rêve");
 
       quantiteDansPanierApi(idProduitDisponible).should("eq", quantiteAvant + 2);
     });

@@ -1,0 +1,13 @@
+# Dépendances Node
+node_modules/
+
+# Données internes de la base MariaDB (générées par Docker)
+mysql/
+
+# Résultats d'exécution Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Fichiers système
+.DS_Store
